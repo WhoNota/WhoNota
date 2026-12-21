@@ -16,7 +16,7 @@
 
 <div align="center">
 
-# ✦  ABOUT  ✦
+# ✦  ᴀʙᴏᴜᴛ  ✦
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1&pause=999999&color=93C5FD&center=true&vCenter=true&width=900&lines=USER+%3A+WHO+NOTA+%7C+ROLE+%3A+PYTHON+DEVELOPER+%7C+STATUS+%3A+ONLINE"/>
 
@@ -30,7 +30,7 @@
 
 <div align="center">
 
-# ✦  TECH GALAXY  ✦
+# ✦  ᴛᴇᴄʜ ɢᴀʟᴀxʏ  ✦
 
 <img src="https://skillicons.dev/icons?i=python,js,html,css,nodejs,mongodb,git,github,linux,vscode,figma,bash&theme=dark&perline=12"/>
 
@@ -44,7 +44,7 @@
 
 <div align="center">
 
-# ✦  GITHUB COMMAND CENTER  ✦
+# ✦  ɢɪᴛʜᴜʙ ᴄᴏᴍᴍᴀɴᴅ ᴄᴇɴᴛᴇʀ  ✦
 
 <img height="190" src="https://github-readme-stats.vercel.app/api?username=WhoNota&show_icons=true&hide_border=true&bg_color=050816&title_color=60A5FA&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github&include_all_commits=true"/>
 
@@ -60,7 +60,7 @@
 
 <div align="center">
 
-# ✦  LIVE ACTIVITY MATRIX  ✦
+# ✦  ʟɪᴠᴇ ᴀᴄᴛɪᴠɪᴛʏ ᴍᴀᴛʀɪx  ✦
 
 <img width="100%" src="https://ghchart.rshah.org/2563EB/WhoNota" alt="Contribution Graph"/>
 
@@ -80,7 +80,7 @@
 
 <div align="center">
 
-# ✦  CONTRIBUTION ANIMATIONS  ✦
+# ✦  ᴄᴏɴᴛʀɪʙᴜᴛɪᴏɴ ᴀɴɪᴍᴀᴛɪᴏɴꜱ  ✦
 
 <img width="100%" src="https://raw.githubusercontent.com/WhoNota/WhoNota/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 
@@ -94,7 +94,7 @@
 
 <div align="center">
 
-# ✦  REPO CARD  ✦
+# ✦  ʀᴇᴘᴏ ᴄᴀʀᴅ  ✦
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WhoNota&theme=github_dark"/>
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WhoNota&theme=github_dark"/>
@@ -107,7 +107,7 @@
 
 <div align="center">
 
-# ✦  ANIMATED DEVELOPER TERMINAL  ✦
+# ✦  ᴀɴɪᴍᴀᴛᴇᴅ ᴅᴇᴠᴇʟᴏᴘᴇʀ ᴛᴇʀᴍɪɴᴀʟ  ✦
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=19&duration=1500&pause=400&color=F8FAFC&center=true&vCenter=true&width=1050&height=180&lines=%3E+INITIALIZING+ISMAIL+CORE...;%3E+LOADING+PYTHON+ENVIRONMENT...;%3E+CONNECTING+AUTOMATION+MODULES...;%3E+BUILDING+THE+NEXT+PROJECT...;%3E+RUNNING+TESTS...+PASSED;%3E+DEPLOYMENT+READY...+%E2%9C%A6"/>
 
@@ -117,7 +117,7 @@
 
 <div align="center">
 
-# ✦  ANIMATION STREAM  ✦
+# ✦  ᴀɴɪᴍᴀᴛɪᴏɴ ꜱᴛʀᴇᴀᴍ  ✦
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1900&pause=500&color=22C55E&center=true&vCenter=true&width=1000&lines=LEARN+EVERY+DAY+%E2%9A%A1;BUILD+EVERY+IDEA+%F0%9F%9A%80;BREAK+LIMITS+%E2%9C%A6;CREATE+THE+NEXT+VERSION+OF+YOURSELF+%E2%9C%A8"/>
 
@@ -131,7 +131,7 @@
 
 <div align="center">
 
-# ✦  ACHIEVEMENT VAULT  ✦
+# ✦  ᴀᴄʜɪᴇᴠᴇᴍᴇɴᴛ ᴠᴀᴜʟᴛ  ✦
 
 <img src="https://github-profile-trophy.vercel.app/?username=WhoNota&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=12&row=1&column=7"/>
 
@@ -141,7 +141,7 @@
 
 <div align="center">
 
-# ✦  CONNECT  ✦
+# ✦  ᴄᴏɴɴᴇᴄᴛ  ✦
 
 <a href="https://t.me/WhoNota">
 <img src="https://img.shields.io/badge/TELEGRAM-229ED9?style=for-the-badge&logo=telegram&logoColor=white&labelColor=050816"/>
