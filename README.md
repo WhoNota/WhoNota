@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,20:101B45,45:1D4ED8,70:7C3AED,100:050816&text=ISMAIL%20JAHID%20%7C%20YOUR%20NAME&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%E2%9C%A6%20AUTOMATION%20%E2%9C%A6%20TELEGRAM%20BOTS&descSize=18&descColor=BFDBFE&descAlignY=61&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050816,20:101B45,45:1D4ED8,70:7C3AED,100:050816&text=WHO%20NOTA&fontSize=72&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20DEVELOPER%20%E2%9C%A6%20AUTOMATION%20%E2%9C%A6%20TELEGRAM%20BOTS&descSize=18&descColor=BFDBFE&descAlignY=61&animation=twinkling"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=27&duration=2800&pause=700&color=60A5FA&center=true&vCenter=true&width=1000&height=70&lines=WELCOME+TO+MY+DIGITAL+UNIVERSE;PYTHON+DEVELOPER+%E2%9A%A1;AUTOMATION+BUILDER+%E2%9C%A6;TELEGRAM+BOT+DEVELOPER+%E2%9A%99%EF%B8%8F;CODE+%E2%86%92+CREATE+%E2%86%92+EVOLVE+%E2%86%92+REPEAT"/>
 
@@ -18,7 +18,7 @@
 
 # ✦  ABOUT  ✦
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1&pause=999999&color=93C5FD&center=true&vCenter=true&width=900&lines=USER+%3A+YOUR+NAME+%7C+ROLE+%3A+PYTHON+DEVELOPER+%7C+STATUS+%3A+ONLINE"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=1&pause=999999&color=93C5FD&center=true&vCenter=true&width=900&lines=USER+%3A+WHO+NOTA+%7C+ROLE+%3A+PYTHON+DEVELOPER+%7C+STATUS+%3A+ONLINE"/>
 
 <br/>
 
