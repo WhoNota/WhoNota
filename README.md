@@ -62,7 +62,7 @@
 
 # ✦  LIVE ACTIVITY MATRIX  ✦
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=WhoNota&bg_color=050816&color=CBD5E1&line=2563EB&point=A78BFA&area=true&area_color=172554&hide_border=true&radius=12"/>
+<img width="100%" src="https://ghchart.rshah.org/2563EB/WhoNota" alt="Contribution Graph"/>
 
 <br/><br/>
 
