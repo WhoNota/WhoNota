@@ -44,7 +44,7 @@
 
 <div align="center">
 
-# ✦  ɢɪᴛʜᴜʙ ᴄᴏᴍᴍᴀɴᴅ ᴄᴇɴᴛᴇʀ  ✦
+# ✦  ɢɪᴛʜᴜʙ ᴄᴍᴅ ᴄᴇɴᴛᴇʀ  ✦
 
 <img height="190" src="https://github-readme-stats.vercel.app/api?username=WhoNota&show_icons=true&hide_border=true&bg_color=050816&title_color=60A5FA&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github&include_all_commits=true"/>
 
@@ -80,7 +80,7 @@
 
 <div align="center">
 
-# ✦  ᴄᴏɴᴛʀɪʙᴜᴛɪᴏɴ ᴀɴɪᴍᴀᴛɪᴏɴꜱ  ✦
+# ✦  ɢᴀᴍᴇ & ᴀɴɪᴍᴀᴛɪᴏɴ ✦
 
 <img width="100%" src="https://raw.githubusercontent.com/WhoNota/WhoNota/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
 
@@ -107,7 +107,7 @@
 
 <div align="center">
 
-# ✦  ᴀɴɪᴍᴀᴛᴇᴅ ᴅᴇᴠᴇʟᴏᴘᴇʀ ᴛᴇʀᴍɪɴᴀʟ  ✦
+# ✦  ᴅᴇᴠᴇʟᴏᴘᴇʀ ᴛᴇʀᴍɪɴᴀʟ  ✦
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=19&duration=1500&pause=400&color=F8FAFC&center=true&vCenter=true&width=1050&height=180&lines=%3E+INITIALIZING+ISMAIL+CORE...;%3E+LOADING+PYTHON+ENVIRONMENT...;%3E+CONNECTING+AUTOMATION+MODULES...;%3E+BUILDING+THE+NEXT+PROJECT...;%3E+RUNNING+TESTS...+PASSED;%3E+DEPLOYMENT+READY...+%E2%9C%A6"/>
 
