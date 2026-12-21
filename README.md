@@ -133,7 +133,9 @@
 
 # ✦  ᴀᴄʜɪᴇᴠᴇᴍᴇɴᴛ ᴠᴀᴜʟᴛ  ✦
 
-<img src="https://github-profile-trophy.vercel.app/?username=WhoNota&theme=algolia&no-frame=true&no-bg=true&margin-w=10&margin-h=12&row=1&column=7"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TELEGRAM_BOTS-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/>
+<img src="https://img.shields.io/badge/AUTOMATION-16A34A?style=for-the-badge&logo=githubactions&logoColor=white"/>
 
 </div>
 
