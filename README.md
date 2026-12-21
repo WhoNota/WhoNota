@@ -163,7 +163,7 @@
 REQUIRED WORKFLOWS
 
 1) SNAKE:
-.github/workflows/snake.yml
+.github/workflows/main.yml
 
 2) 3D CONTRIBUTION:
 .github/workflows/3d-contrib.yml
